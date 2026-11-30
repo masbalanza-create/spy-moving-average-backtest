@@ -1,44 +1,28 @@
-# Comparación histórica de estrategias SPY: 2017–2021
+# Historical comparison of SPY strategies: 2017–2021
 
-Capital inicial: 10.000 dólares  
-Periodo evaluado: 14/09/2017–31/12/2021
+Initial capital: $10,000  
+Evaluation period: 2017-09-14 to 2021-12-31
 
-| Estrategia | Capital final | Rendimiento anualizado | Peor caída | Sharpe |
+| Strategy | Final capital | Annualized return | Maximum drawdown | Sharpe ratio |
 |---|---:|---:|---:|---:|
-| Medias 20/200 | $14.671,62 | 9,33 % | -34,20 % | 0,62 |
-| Medias 50/200 | $15.471,97 | 10,69 % | -33,72 % | 0,65 |
-| Medias 100/200 | $15.492,06 | 10,72 % | -33,72 % | 0,63 |
-| Comprar y mantener SPY | $20.533,19 | 18,22 % | -33,72 % | 0,93 |
+| 20/200 moving averages | $14,671.62 | 9.33% | -34.20% | 0.62 |
+| 50/200 moving averages | $15,471.97 | 10.69% | -33.72% | 0.65 |
+| 100/200 moving averages | $15,492.06 | 10.72% | -33.72% | 0.63 |
+| Buy and hold SPY | $20,533.19 | 18.22% | -33.72% | 0.93 |
 
-## Qué observamos
+## What we observed
 
-- En este periodo, las tres estrategias de medias terminaron por debajo de comprar y mantener.
-- La estrategia 100/200 quedó apenas por encima de la 50/200: una diferencia demasiado pequeña para concluir que sea mejor.
-- Las estrategias no redujeron la peor caída frente a SPY; la 20/200 tuvo una caída ligeramente mayor.
-- El Sharpe también fue inferior en las tres estrategias. En esta comparación, comprar y mantener obtuvo más rendimiento por unidad de variabilidad.
+- All three moving-average strategies finished below buy and hold over this period.
+- The 100/200 strategy finished only slightly above the 50/200 strategy. The difference is too small to conclude that it is better.
+- The strategies did not reduce the maximum drawdown compared with SPY. The 20/200 strategy had a slightly larger drawdown.
+- All three strategies had a lower Sharpe ratio. In this comparison, buy and hold delivered more return per unit of variability.
 
-## Conclusión
+## Conclusion
 
-La estrategia de medias móviles no superó a comprar y mantener en esta validación histórica. No elegimos una configuración como “la mejor” solo porque su resultado sea un poco más alto: esta prueba cubre un único periodo y no garantiza resultados futuros.
+The moving-average strategy did not outperform buy and hold in this historical validation. We do not select a configuration as “the best” just because its result is marginally higher: this test covers one period and does not guarantee future performance.
 
-Es una simulación educativa, no una recomendación de inversión.
+This is an educational simulation, not investment advice.
 
+## Limitation of the comparison
 
-## Limitación de la comparación
-
-Antes de esta comparación ya habíamos observado resultados de 2022–2026.
-Después probamos los mismos parámetros en 2017–2021. Por eso, este ejercicio
-sirve para comparar periodos históricos, pero no es una prueba independiente
-estricta: conocer resultados posteriores pudo influir en qué parámetros
-decidimos probar. Los cálculos no cambian; esta limitación afecta a la fuerza
-de las conclusiones.
-
-
-## Limitación de la comparación
-
-Antes de esta comparación ya habíamos observado resultados de 2022–2026.
-Después probamos los mismos parámetros en 2017–2021. Por eso, este ejercicio
-sirve para comparar periodos históricos, pero no es una prueba independiente
-estricta: conocer resultados posteriores pudo influir en qué parámetros
-decidimos probar. Los cálculos no cambian; esta limitación afecta a la fuerza
-de las conclusiones.
+We had already examined results from 2022–2026 before running this comparison on 2017–2021 with the same parameters. Therefore, this is a historical comparison, but not a strictly independent test: seeing later-period results may have influenced which parameters we chose to test. The calculations are unchanged; this limitation weakens the conclusions.
