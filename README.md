@@ -146,3 +146,38 @@ python 04_resumen_anual.py
 - Los datos históricos descargados pueden cambiar o actualizarse.
 - Se había observado parte de los periodos y parámetros al desarrollar el análisis; las pruebas no son completamente independientes.
 - Es una simulación histórica con fines educativos, no una recomendación de inversión.
+
+
+## English terminology and file-name glossary
+
+The project was initially written in Spanish. Some Python scripts, generated files, and CSV column names keep their original Spanish names so existing commands and outputs remain compatible. Their meanings are listed below.
+
+### Python scripts
+
+| File | English meaning |
+|---|---|
+| `01_datos.py` | Download data and compare the strategy with buy and hold |
+| `02_walk_forward.py` | Run the walk-forward evaluation |
+| `03_sensibilidad_costes.py` | Evaluate sensitivity to transaction costs |
+| `04_resumen_anual.py` | Summarize results by year |
+| `01_datos_pre_validacion.py` | Earlier pre-validation analysis |
+
+### Common Spanish terms in output names
+
+| Spanish term | English meaning |
+|---|---|
+| `datos` | data |
+| `resultados` | results |
+| `validacion` | validation |
+| `elecciones` | selections |
+| `resumen` | summary |
+| `sensibilidad_costes` | cost sensitivity |
+| `capital` | capital / portfolio value |
+| `posicion` | position |
+| `rendimiento` | return |
+| `cierre` | closing price |
+| `senal` | signal |
+| `accion` | action |
+| `entra` / `sale` / `mantiene` | enter / exit / hold |
+
+These labels describe the existing files and data; the English descriptions in this README are the guide for readers.
